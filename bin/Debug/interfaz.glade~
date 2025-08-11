@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated with glade 3.40.0 -->
+<interface>
+  <requires lib="gtk+" version="3.6"/>
+  <object class="GtkWindow" id="ventana">
+    <property name="can-focus">False</property>
+    <property name="default-width">1200</property>
+    <property name="default-height">720</property>
+    <child>
+      <object class="GtkFixed" id="fix">
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkButton" id="botoningreso">
+            <property name="label" translatable="yes">Ingresar al Sistema</property>
+            <property name="width-request">200</property>
+            <property name="height-request">50</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <property name="tooltip-text" translatable="yes">Presioname para ingresar al sistema de gestion</property>
+            <property name="relief">half</property>
+            <property name="use-underline">True</property>
+            <signal name="clicked" handler="Ingreso" swapped="yes"/>
+          </object>
+          <packing>
+            <property name="x">168</property>
+            <property name="y">130</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="botonsalir">
+            <property name="label" translatable="yes">Salir del Sistema</property>
+            <property name="width-request">200</property>
+            <property name="height-request">50</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <property name="use-underline">True</property>
+            <property name="image-position">top</property>
+            <property name="always-show-image">True</property>
+            <signal name="clicked" handler="gtk_main_quit" swapped="no"/>
+          </object>
+          <packing>
+            <property name="x">167</property>
+            <property name="y">226</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="mensajemenu">
+            <property name="width-request">200</property>
+            <property name="height-request">50</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">HIPERMERCADO CACHAMAY</property>
+            <attributes>
+              <attribute name="font-desc" value="Segoe UI Variable Text Semi-Bold 24"/>
+              <attribute name="style" value="normal"/>
+              <attribute name="weight" value="bold"/>
+              <attribute name="foreground" value="#000000000000"/>
+              <attribute name="background" value="#f6f6f5f5f4f4"/>
+            </attributes>
+          </object>
+          <packing>
+            <property name="x">69</property>
+            <property name="y">23</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="derechos">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">©2024-2025</property>
+          </object>
+          <packing>
+            <property name="x">237</property>
+            <property name="y">296</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>
